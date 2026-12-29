@@ -1,0 +1,3 @@
+# Provenance and educational scope
+
+The public official scikit-image [Euler number teaching example](https://scikit-image.org/docs/stable/auto_examples/segmentation/plot_euler_number.html) explains the complementary connectivity convention for foreground and background. The reference supplies only mathematical context. The code, example patterns, presentation and cover illustration are original independent implementations. No example code, package source, imagery, datasets, or external assets were copied. No real images or measurements are submitted or analyzed. The sample fields are invented arrays, not real terrain, medicine, safety decisions or navigation. No official partnership, endorsement, or license grant is implied.
