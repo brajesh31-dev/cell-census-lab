@@ -1,0 +1,3 @@
+# Contributing
+
+Provide an independently reproducible synthetic field, desired connectivity, observed component labels/counts and expected metrics. Add a model regression and update browser checks where interaction changes. Run the Node suite and the actual browser contract where available. Preserve row-major labels, complementary connectivity, exact perimeter units, native keyboard/touch controls, and private local operation. Document the actual evidence; do not claim hosted checks prematurely. Never submit real scans, addresses, credentials or copied artwork. Use the repository's reporting process for security issues.
