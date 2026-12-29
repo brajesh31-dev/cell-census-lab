@@ -1,0 +1,3 @@
+# Security policy
+
+Report possible vulnerabilities through private reporting if available; avoid posting secrets, personal records or exploitable details in public issues. This zero-runtime-dependency site processes only original toy binary arrays in memory. It does not accept real imaging, credentials or uploads. Default content security policy permits only same-origin scripts, styles, and images, prohibits object embedding, base changes and form submission. Tests assert no external requests and validate field boundaries. Contributors should keep workflow actions pinned and maintain input validation and the local-only model.
