@@ -1,0 +1,16 @@
+name: Model discrepancy
+description: Report a synthetic cell-census discrepancy
+body:
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Synthetic mask and neighbor rule
+      description: Supply toy binary cells only; no personal or real imagery.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and observed counts / components
+    validations:
+      required: true
